@@ -1,9 +1,9 @@
 Priority,Target week,ID,Item,Lead,Test
-Must,4,FR-AUTH-01,Register an account,Nursultan,AT-FR-AUTH-01
-Must,4,FR-AUTH-02,Sign in,Nursultan,AT-FR-AUTH-02
-Must,4,FR-AUTH-03,Sign out,Nursultan,AT-FR-AUTH-03
-Must,4,FR-PRO-01,View and edit own profile,Tamir,AT-FR-PRO-01
-Must,4,FR-PRO-02,View another student's exchange profile,Tamir,AT-FR-PRO-02
+Must,5,FR-AUTH-01,Register an account,Nursultan,AT-FR-AUTH-01
+Must,5,FR-AUTH-02,Sign in,Nursultan,AT-FR-AUTH-02
+Must,5,FR-AUTH-03,Sign out,Nursultan,AT-FR-AUTH-03
+Must,5,FR-PRO-01,View and edit own profile,Tamir,AT-FR-PRO-01
+Must,5,FR-PRO-02,View another student's exchange profile,Tamir,AT-FR-PRO-02
 Must,5,FR-SKL-01,Manage offered skills,Nursultan,AT-FR-SKL-01
 Must,5,FR-SKL-02,Manage wanted skills,Nursultan,AT-FR-SKL-02
 Must,5,FR-SKL-03,Use a consistent skill catalogue,Nursultan,AT-FR-SKL-03

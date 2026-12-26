@@ -1,0 +1,7 @@
+Risk and trigger,P,Impact,KZT,Exposure,Owner and response
+R1   No partner in more than half of pilot searches,40%,High   5 h,10000,4000,Tamir checks catalogue gaps and keeps manual search visible.
+R2   Two decisions persist for one request,20%,High   8 h,16000,3200,"Nursultan blocks release, fixes the conditional update and reruns race tests."
+R3   Fewer than five volunteers by W7,30%,Medium   4 h,8000,2400,Tamir opens reserve slots and reports any shortfall.
+R4   Hosting exceeds free allowance,25%,Medium   cash,12000,3000,Nursultan sets a spending alert and moves the demo to local synthetic data.
+R5   Unrelated user sees an agreement,10%,High   10 h,20000,2000,"Nursultan stops the pilot, restricts access and repeats permission checks."
+R6   Client and API disagree on fields,30%,Medium   5 h,10000,3000,Tamir compares the schema with the failing response and adds a fixture.

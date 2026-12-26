@@ -1,0 +1,12 @@
+Week,Nursultan,Tamir,N / T,Dependency and exit check
+1,Scope and user roles,Review user evidence,7 / 8,Start with the brief. Agree on one exchange journey.
+2,Compare stack and define SRS,Compare systems and refine scope,8 / 7,Use W1 evidence. Freeze the PA1 scope.
+3,Data model and account API design,Profile and discovery mockups,8 / 8,Use SRS. Agree on fields and response shapes.
+4,"Matching PoC, tests and ADRs",Walk through UX and review pilot tasks,9 / 7,Use W3 fields. Review PA2 with passing logic tests.
+5,"Integrate accounts, profiles and matching","Connect profile, search and match views",9 / 7,Use W4 rule. Demonstrate search against stored data.
+6,Request transitions and agreement API,Inbox and agreement forms,8 / 8,Use W5 identities. Persist an accepted exchange.
+7,"Race, permission and load tests",Browser and keyboard checks,8 / 7,Use W6 build. Remove pilot blockers.
+8,Measure and analyse results,Run five pilot sessions,6 / 9,"After consent and W7 checks, review failures and medians."
+9,Fix priority defects and rerun tests,Correct UX issues and repeat checks,7 / 6,Use W8 findings. Resolve critical defects.
+10,Setup guide and release audit,Demo and defence materials,5 / 8,Use W9 build. Reproduce from a clean checkout.
+Total,75 hours,75 hours,150,"Sprint totals 30, 32, 32, 30 and 26 hours."
