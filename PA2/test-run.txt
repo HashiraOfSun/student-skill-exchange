@@ -1,0 +1,15 @@
+✔ AT-FR-MAT-01 excludes self and disabled peers (0.833083ms)
+✔ AT-FR-MAT-02 states both directions and removes duplicate links (0.116583ms)
+✔ AT-FR-MAT-03 manual fallback when B leaves (0.052125ms)
+✔ AT-FR-MAT-03 identifies missing fields (0.071792ms)
+✔ manual search includes one-way offers and filters inactive profiles (0.0475ms)
+✔ reject inactive requester (0.133917ms)
+✔ all 256 two-skill combinations agree with a pairwise oracle (0.659375ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 75.413208

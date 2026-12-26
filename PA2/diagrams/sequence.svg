@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="550" viewBox="0 0 1200 550"><rect width="100%" height="100%" fill="white"/>
+<rect x="18" y="6" width="256" height="56" rx="12" fill="#edf5f9" stroke="#9dbac6" stroke-width="2"/>
+<text x="146" y="39" text-anchor="middle" fill="#006760" font-family="Arial" font-size="23" font-weight="700">Recipient</text>
+<polyline fill="none" stroke="#357681" stroke-width="3" points="146,62 146,531"/>
+<rect x="320" y="6" width="256" height="56" rx="12" fill="#edf5f9" stroke="#9dbac6" stroke-width="2"/>
+<text x="448" y="39" text-anchor="middle" fill="#006760" font-family="Arial" font-size="23" font-weight="700">Web client</text>
+<polyline fill="none" stroke="#357681" stroke-width="3" points="448,62 448,531"/>
+<rect x="622" y="6" width="256" height="56" rx="12" fill="#edf5f9" stroke="#9dbac6" stroke-width="2"/>
+<text x="750" y="39" text-anchor="middle" fill="#006760" font-family="Arial" font-size="23" font-weight="700">Request service</text>
+<polyline fill="none" stroke="#357681" stroke-width="3" points="750,62 750,531"/>
+<rect x="924" y="6" width="256" height="56" rx="12" fill="#edf5f9" stroke="#9dbac6" stroke-width="2"/>
+<text x="1052" y="39" text-anchor="middle" fill="#006760" font-family="Arial" font-size="23" font-weight="700">PostgreSQL</text>
+<polyline fill="none" stroke="#357681" stroke-width="3" points="1052,62 1052,531"/>
+<polyline fill="none" stroke="#357681" stroke-width="3" points="146,119 448,119 436,112 448,119 436,126"/>
+<text x="297" y="107" text-anchor="middle" fill="#153858" font-family="Arial" font-size="19" font-weight="400">Accept request</text>
+<polyline fill="none" stroke="#357681" stroke-width="3" points="448,176 750,176 738,169 750,176 738,183"/>
+<text x="599" y="164" text-anchor="middle" fill="#153858" font-family="Arial" font-size="19" font-weight="400">POST /v1/requests/id/accept</text>
+<polyline fill="none" stroke="#357681" stroke-width="3" points="750,233 1052,233 1040,226 1052,233 1040,240"/>
+<text x="901" y="221" text-anchor="middle" fill="#153858" font-family="Arial" font-size="19" font-weight="400">BEGIN and check recipient</text>
+<polyline fill="none" stroke="#357681" stroke-width="3" points="750,290 1052,290 1040,283 1052,290 1040,297"/>
+<text x="901" y="278" text-anchor="middle" fill="#153858" font-family="Arial" font-size="19" font-weight="400">Update if pending</text>
+<polyline fill="none" stroke="#357681" stroke-width="3" points="750,347 1052,347 1040,340 1052,347 1040,354"/>
+<text x="901" y="335" text-anchor="middle" fill="#153858" font-family="Arial" font-size="19" font-weight="400">Append event and commit</text>
+<polyline fill="none" stroke="#357681" stroke-width="3" points="1052,404 750,404 762,397 750,404 762,411"/>
+<text x="901" y="392" text-anchor="middle" fill="#153858" font-family="Arial" font-size="19" font-weight="400">Committed or rolled back</text>
+<polyline fill="none" stroke="#357681" stroke-width="3" points="750,461 448,461 460,454 448,461 460,468"/>
+<text x="599" y="449" text-anchor="middle" fill="#153858" font-family="Arial" font-size="19" font-weight="400">200 or error</text>
+<polyline fill="none" stroke="#357681" stroke-width="3" points="448,518 146,518 158,511 146,518 158,525"/>
+<text x="297" y="506" text-anchor="middle" fill="#153858" font-family="Arial" font-size="19" font-weight="400">Show persisted state</text>
+</svg>

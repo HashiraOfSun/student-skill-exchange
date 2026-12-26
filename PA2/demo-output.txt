@@ -1,0 +1,27 @@
+{
+  "status": "matched",
+  "missing": [],
+  "matches": [
+    {
+      "id": "B",
+      "give": [
+        "python"
+      ],
+      "receive": [
+        "english"
+      ]
+    }
+  ],
+  "manual": [
+    "B",
+    "C"
+  ]
+}
+{
+  "status": "no-match",
+  "missing": [],
+  "matches": [],
+  "manual": [
+    "C"
+  ]
+}

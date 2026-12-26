@@ -1,0 +1,39 @@
+Priority,Target week,ID,Item,Lead,Test
+Must,4,FR-AUTH-01,Register an account,Nursultan,AT-FR-AUTH-01
+Must,4,FR-AUTH-02,Sign in,Nursultan,AT-FR-AUTH-02
+Must,4,FR-AUTH-03,Sign out,Nursultan,AT-FR-AUTH-03
+Must,4,FR-PRO-01,View and edit own profile,Tamir,AT-FR-PRO-01
+Must,4,FR-PRO-02,View another student's exchange profile,Tamir,AT-FR-PRO-02
+Must,5,FR-SKL-01,Manage offered skills,Nursultan,AT-FR-SKL-01
+Must,5,FR-SKL-02,Manage wanted skills,Nursultan,AT-FR-SKL-02
+Must,5,FR-SKL-03,Use a consistent skill catalogue,Nursultan,AT-FR-SKL-03
+Must,5,FR-SRCH-01,Search and filter students,Tamir,AT-FR-SRCH-01
+Must,5,FR-SRCH-02,Explain empty search results,Tamir,AT-FR-SRCH-02
+Must,5,FR-MAT-01,Generate reciprocal partner suggestions,Nursultan,AT-FR-MAT-01
+Must,5,FR-MAT-02,Explain each suggestion,Nursultan,AT-FR-MAT-02
+Must,5,FR-MAT-03,Handle incomplete profiles and no matches,Nursultan,AT-FR-MAT-03
+Must,6,FR-REQ-01,Send an exchange request,Nursultan,AT-FR-REQ-01
+Must,6,FR-REQ-02,View incoming and outgoing requests,Nursultan,AT-FR-REQ-02
+Must,6,FR-REQ-03,Accept or decline a request,Nursultan,AT-FR-REQ-03
+Must,6,FR-REQ-04,Cancel a pending request,Nursultan,AT-FR-REQ-04
+Must,6,FR-REQ-05,Preserve request status history,Nursultan,AT-FR-REQ-05
+Must,6,FR-AGR-01,Record agreed details,Tamir,AT-FR-AGR-01
+Must,6,FR-AGR-02,Update agreed details,Tamir,AT-FR-AGR-02
+Must,6,FR-AGR-03,Keep sessions outside the platform,Tamir,AT-FR-AGR-03
+Must,7,NFR-SEC-01,Protect passwords,Nursultan,AT-NFR-SEC-01
+Must,7,NFR-SEC-02,Enforce authentication and object-level authorization,Nursultan,AT-NFR-SEC-02
+Must,7,NFR-SEC-03,Validate untrusted input,Nursultan,AT-NFR-SEC-03
+Must,7,NFR-SEC-04,Protect transport and secrets,Nursultan,AT-NFR-SEC-04
+Must,7,NFR-SEC-05,Limit authentication abuse,Nursultan,AT-NFR-SEC-05
+Must,7,NFR-SEC-06,Minimise exposed personal data,Nursultan,AT-NFR-SEC-06
+Must,7,NFR-REL-01,Preserve request consistency,Nursultan,AT-NFR-REL-01
+Must,7,NFR-MNT-01,Maintain the API contract,Nursultan,AT-NFR-MNT-01
+Must,7,NFR-MNT-02,Verify mandatory requirements,Nursultan,AT-NFR-MNT-02
+Must,8,NFR-USA-01,Complete the main scenario,Tamir,AT-NFR-USA-01
+Must,8,NFR-USA-02,Provide clear system feedback,Tamir,AT-NFR-USA-02
+Must,8,NFR-USA-03,Support keyboard use and readable labels,Tamir,AT-NFR-USA-03
+Must,8,NFR-PERF-01,API response time,Nursultan,AT-NFR-PERF-01
+Must,8,NFR-COM-01,Browser compatibility,Tamir,AT-NFR-COM-01
+Must,8,NFR-COM-02,Responsive web interface,Tamir,AT-NFR-COM-02
+Should,9,NFR-PERF-02,Core page loading,Tamir,AT-NFR-PERF-02
+Could,Deferred,FR-AUTH-04,Recover access,Nursultan,AT-FR-AUTH-04
