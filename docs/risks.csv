@@ -1,0 +1,8 @@
+ID,Trigger,Probability,Severity,Impact_KZT,EMV_KZT,Owner,Response
+R1,More than half of natural searches lack a partner,0.40,High,10000,4000,Tamir,Keep manual search and log missing categories in pilot
+R2,Two decisions persist or an event is missing,0.15,High,16000,2400,Nursultan,Block release and rerun M11 and M12 against PostgreSQL
+R3,Fewer than five volunteers by W7,0.30,Medium,8000,2400,Tamir,Reserve additional sessions and record the shortfall
+R4,Staging crosses free quota,0.25,Medium,12000,3000,Nursultan,Set alert and keep offline build available
+R5,Unrelated account reads an agreement,0.10,High,20000,2000,Nursultan,Stop pilot and repeat ownership matrix
+R6,Client contract differs from staged API,0.30,Medium,10000,3000,Tamir,Freeze response fixtures and review fields before porting
+R7,PostgreSQL cannot replay the SQLite journey in W6,0.35,High,12000,4200,Nursultan,Port one transaction first and run the two-account test before UI work

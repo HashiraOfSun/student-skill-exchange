@@ -1,0 +1,31 @@
+✔ AT-FR-MAT-01 excludes self and disabled peers (4.957776ms)
+✔ AT-FR-MAT-02 states both directions and removes duplicate links (0.432914ms)
+✔ AT-FR-MAT-03 manual fallback when B leaves (0.225728ms)
+✔ AT-FR-MAT-03 identifies missing fields (0.389386ms)
+✔ manual search includes one-way offers and filters inactive profiles (0.134969ms)
+✔ reject inactive requester (0.489462ms)
+✔ all 256 two-skill combinations agree with a pairwise oracle (8.617019ms)
+✔ M01 | Registration, duplicate email, invalid email, login and sign-out replay (616.586269ms)
+✔ M02 | Two registered students complete a full exchange that survives reopening SQLite (345.142382ms)
+✔ M03 | Skill deduplication, independent goals, incomplete profile and validation rollback (64.536511ms)
+✔ M04 | Search by skill and category, clear empty results, no self or peer email (39.488476ms)
+✔ M05 | Match loses one direction but manual search still works (41.30897ms)
+✔ M06 | Reject self, incompatible skills and duplicate pending requests (58.292332ms)
+✔ M07 | Only recipient decides, terminal transitions stay closed and history persists (66.622887ms)
+✔ M08 | Sender cancels once and a new proposal is possible (55.937965ms)
+✔ M09 | No private history or agreement access for a third student (60.94856ms)
+✔ M10 | Meeting time, format, shared edits and editor attribution (71.386933ms)
+simulated event error
+✔ M11 | Event insertion failure rolls back the decision (30.172852ms)
+✔ M12 | Competing accept and cancel produce one durable decision (33.821448ms)
+✔ M13 | Separate demo spaces, origin checks and own-profile scope (35.384003ms)
+✔ M14 | Start screen, style sheet and session requirement for protected forms (33.151786ms)
+✔ M15 | Walk the demo using the hidden values in the rendered HTML forms (61.134852ms)
+ℹ tests 22
+ℹ suites 0
+ℹ pass 22
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2252.900225

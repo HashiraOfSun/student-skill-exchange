@@ -1,0 +1,42 @@
+ID,Priority,Week,Task,Assigned lead,State,Evidence or next check
+FR-AUTH-01,Must,5,Register an account,Nursultan,Local scenario,M01
+FR-AUTH-02,Must,5,Sign in,Nursultan,Local scenario,M01
+FR-AUTH-03,Must,5,Sign out,Nursultan,Local scenario,M01
+FR-PRO-01,Must,5,View and edit own profile,Tamir,Local scenario,M02 M03 M13
+FR-PRO-02,Must,5,View another student's exchange profile,Tamir,Local scenario,M02 M04
+FR-SKL-01,Must,5,Manage offered skills,Nursultan,Local scenario,M02 M03 M07
+FR-SKL-02,Must,5,Manage wanted skills,Nursultan,Local scenario,M02 M03 M07
+FR-SKL-03,Must,5,Use a consistent skill catalogue,Nursultan,Local scenario,M02 M03
+FR-SRCH-01,Must,5,Search and filter students,Tamir,Local scenario,M04
+FR-SRCH-02,Must,5,Explain empty search results,Tamir,Local scenario,M04
+FR-MAT-01,Must,5,Generate reciprocal partner suggestions,Nursultan,Local scenario,M05
+FR-MAT-02,Must,5,Explain each suggestion,Nursultan,Local scenario,M05 M15
+FR-MAT-03,Must,5,Handle incomplete profiles and no matches,Nursultan,Local scenario,M03 M05
+FR-REQ-01,Must,6,Send an exchange request,Nursultan,Local scenario,M06
+FR-REQ-02,Must,6,View incoming and outgoing requests,Nursultan,Local scenario,M02 M15
+FR-REQ-03,Must,6,Accept or decline a request,Nursultan,Local scenario,M07 M15
+FR-REQ-04,Must,6,Cancel a pending request,Nursultan,Local scenario,M08
+FR-REQ-05,Must,6,Preserve request status history,Nursultan,Local scenario,M07 M11 M12
+FR-AGR-01,Must,6,Record agreed details,Tamir,Local scenario,M09 M10 M15
+FR-AGR-02,Must,6,Update agreed details,Tamir,Local scenario,M10
+FR-AGR-03,Must,6,Keep sessions outside the platform,Tamir,Local scenario,M10
+NFR-SEC-01,Must,7,Protect passwords,Nursultan,In review,M01 / inspect salted storage
+NFR-SEC-02,Must,7,Enforce authentication and object-level authorization,Nursultan,In review,M09 M13 M14 / all routes
+NFR-SEC-03,Must,7,Validate untrusted input,Nursultan,In review,M03 M10 / input matrix
+NFR-SEC-04,Must,7,Protect transport and secrets,Nursultan,To do,Staging HTTPS
+NFR-SEC-05,Must,7,Limit authentication abuse,Nursultan,In review,Check limit and expiry
+NFR-SEC-06,Must,7,Minimise exposed personal data,Nursultan,In review,M04 / schema check
+NFR-REL-01,Must,7,Preserve request consistency,Nursultan,In review,M11 M12 / repeat on PostgreSQL
+NFR-MNT-01,Must,7,Maintain the API contract,Nursultan,To do,OpenAPI contract
+NFR-MNT-02,Must,7,Verify mandatory requirements,Nursultan,In review,Complete acceptance matrix
+NFR-USA-01,Must,8,Complete the main scenario,Tamir,To do,Five student pilot
+NFR-USA-02,Must,8,Provide clear system feedback,Tamir,In review,M03 M04 / observe feedback
+NFR-USA-03,Must,8,Support keyboard use and readable labels,Tamir,To do,Keyboard and contrast
+NFR-PERF-01,Must,8,API response time,Nursultan,To do,20 concurrent clients
+NFR-COM-01,Must,8,Browser compatibility,Tamir,To do,Four browsers
+NFR-COM-02,Must,8,Responsive web interface,Tamir,In review,360 to 1440 px
+NFR-PERF-02,Should,9,Core page loading,Tamir,Optional,After mandatory gates
+FR-AUTH-04,Could,Deferred,Recover access,Nursultan,Optional,After mandatory gates
+MTR-01,Follow-up,6,Port to Express and PostgreSQL,Nursultan,To do,Replay M02 M11 M12
+MTR-02,Follow-up,6,Connect React forms,Tamir,To do,Replay M15 and keyboard checks
+MTR-03,Follow-up,5,Verify remote tag and access,Both,To do,Compare commit IDs in fresh clone
