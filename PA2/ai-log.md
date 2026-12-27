@@ -7,3 +7,10 @@ OpenAI ChatGPT (Codex), 26 December 2026. Key requests are summarised and transl
 4. Keep the AI statement concise. The report identifies the assisted work. The students must review it and explain decisions independently.
 
 The existing prototype and project records predate PA2. There is no claim of a new interview, pilot, production load test, teammate review or supervisor sign-off.
+## AI Use Statement
+
+- Team contribution: 70%
+- AI assistance: 30%
+
+These percentages represent the team's
+approximate self-assessment.
